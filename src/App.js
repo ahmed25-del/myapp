@@ -1,29 +1,25 @@
-import logo from './logo.svg';
 import './App.css';
-import MyFirstComponenet from './MyFirstComponenet';
-
+import Header from './Header';
+import Post from './Content';
+import SideMenu from './SideMenu';
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to refresh.
-        </p>
-        <MyFirstComponenet />
-        <h3>By Ahmed</h3>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <div className="App-body">
+        <div className='App-post'>
+          <Post />
+          <Post />
+          <Post />
+          <Post />
+          <Post />
+        </div>
+        <div className='App-sideMenu'>
+          <SideMenu />
+        </div>
+      </div>
+
     </div>
   );
 }
-
-
 export default App;
