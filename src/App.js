@@ -1,7 +1,6 @@
 import logo from './logo.svg';
 import './App.css';
-import MyFirstComponenet from './MyFirstComponenet';
-
+import Article from './Article';
 function App() {
   return (
     <div className="App">
@@ -10,8 +9,6 @@ function App() {
         <p>
           Edit <code>src/App.js</code> and save to refresh.
         </p>
-        <MyFirstComponenet />
-        <h3>By Ahmed</h3>
         <a
           className="App-link"
           href="https://reactjs.org"
@@ -20,6 +17,10 @@ function App() {
         >
           Learn React
         </a>
+        <Article name="ahmed" email="ahmed@gmail.com" date="1996" desc="abcd" />
+        <Article name="weal" email="weal@gmail.com" date="2000" desc="abcd" />
+        <Article name="mohamed" email="mohamed@gmail.com" date="2001" desc="abcd" />
+        <Article name="hamza" email="hamza@gmail.com" date="2005" desc="abcd" />
       </header>
     </div>
   );
