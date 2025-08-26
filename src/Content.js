@@ -1,14 +1,16 @@
 let elmStyle = {
     border: "2px solid rgb(18, 158, 113)",
-    margin: "15px auto",
+    margin: "10px auto",
     padding: "10px",
+    textAlign: "center"
 };
-export default function Post() {
+export default function Post({ title = "This is the post Title", desc = "This is the post body", children }) {
     return (
         <div style={elmStyle}>
-            <h3>This is the post Title</h3>
+            <h3>{title}</h3>
+            {children}
             <hr />
-            <h6>This is the post body</h6>
+            <h6>{desc}</h6>
         </div>
     );
 }

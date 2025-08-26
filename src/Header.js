@@ -1,7 +1,7 @@
 let elmStyle = {
     width: "90%",
     margin: "10px auto",
-    padding: "15px",
+    padding: "10px",
     backgroundColor: "teal",
     color: "white",
     display: "flex",
