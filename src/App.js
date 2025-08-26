@@ -1,8 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
-import MyFirstComponenet from './MyFirstComponenet';
+import logo from "./logo.svg";
+import "./App.css";
 
 function App() {
+  const tasks = [
+    { id: 1, title: "doing my home work" },
+    { id: 2, title: "reading my book" },
+    { id: 3, title: "go to eat" },
+    { id: 4, title: "clear my room" },
+  ];
+
+  const myTaskList = tasks.map((task) => {
+    return (
+      <li key={task.id} style={{ background: "green" }}>
+        {task.title}
+      </li>
+    );
+  });
+
   return (
     <div className="App">
       <header className="App-header">
@@ -10,8 +24,11 @@ function App() {
         <p>
           Edit <code>src/App.js</code> and save to refresh.
         </p>
-        <MyFirstComponenet />
-        <h3>By Ahmed</h3>
+
+        <div>
+          <ul>{myTaskList}</ul>
+        </div>
+
         <a
           className="App-link"
           href="https://reactjs.org"
@@ -24,6 +41,5 @@ function App() {
     </div>
   );
 }
-
 
 export default App;
