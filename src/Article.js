@@ -26,7 +26,7 @@
 
 
 // eslint-disable-next-line import/no-anonymous-default-export
-export default function ({ name, email, date, desc }) {
+export default function ({ name, email, date, desc = "no description", children }) {
     return (
         <>
             <div style={{
@@ -40,6 +40,7 @@ export default function ({ name, email, date, desc }) {
                 <h6>{date}</h6>
                 <hr />
                 <p>{desc}</p>
+                {children}
             </div>
         </>
     );
