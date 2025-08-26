@@ -26,7 +26,9 @@ export default function SideMenu() {
             </Btns>
             <Btns title="مميز" />
             <Btns title="مفالات الأسبوع" />
-
+            <Btns />
+            <Btns />
+            <Btns />
 
         </div>
     );
@@ -47,5 +49,9 @@ let btnStyle = {
 }
 
 function Btns({ title, children }) {
-    return <button style={btnStyle}>{title}{children}</button>
+    return (<div>
+        {title == null || title === "" ? (<div></div>) : (<button style={btnStyle}>{title}{children}</button>)}
+    </div>);
+
+
 }
